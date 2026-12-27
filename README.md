@@ -20,7 +20,7 @@
 
 - 📄 Know about my experiences [https://docs.google.com/document/d/1IuqqyaxMaW9dQt_I4M0agJP1T5Ui2bpPCQewIpxGDf0/edit?tab=t.0#heading=h.x8fm1uorkbaw](https://docs.google.com/document/d/1IuqqyaxMaW9dQt_I4M0agJP1T5Ui2bpPCQewIpxGDf0/edit?tab=t.0#heading=h.x8fm1uorkbaw)
 
-- ⚡ Real fact: **I am Smart Software Developer**
+- ⚡ Real fact: **I loved to do Smart Work**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
